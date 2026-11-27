@@ -1,0 +1,11 @@
+{
+  "name": "haiz-microinteractions-lab-003",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "HAIZ Experiment 003 — 同源视觉语言与真实资产融合 (Single-Source GLB Homologous Pipeline × Muse/Hairline Kinetic Artworks)",
+  "scripts": {
+    "dev": "python3 -m http.server 4176 --bind 127.0.0.1",
+    "verify": "node scripts/verify-lab003.mjs"
+  }
+}

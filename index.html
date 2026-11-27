@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>HAIZ · Experiment 003 — 同源视觉语言与真实资产融合</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./src/styles/lab003.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="muse-rail" id="muse-rail" aria-label="主导航"></aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="crumb">
+          <span class="crumb-brand mono">HAIZ · EXPERIMENT 003</span>
+          <span class="crumb-sep">/</span>
+          <span class="crumb-now" id="crumb-now">同源建筑</span>
+          <span class="crumb-tag" id="crumb-tag">一号教学楼与府城 26 栋实测坐标</span>
+        </div>
+        <div class="topbar-right">
+          <button class="btn-outline" id="btn-search">检索 <span class="kbd">⌘K</span></button>
+          <button class="btn-outline" id="btn-motion">动态: 完整</button>
+          <button class="btn-outline" id="btn-theme">宣纸亮色</button>
+        </div>
+      </header>
+
+      <main class="workspace" id="workspace"></main>
+
+      <footer class="status-bar">
+        <div class="status-left">
+          <span class="status-dot"></span>
+          <span class="status-text" id="status-text">单源同源管线就绪</span>
+        </div>
+        <div class="mono">SINGLE-SOURCE GLB · 0.00 PX DRIFT · KEYS 1–5 / ⌘K</div>
+      </footer>
+    </div>
+  </div>
+
+  <nav class="muse-dock" id="muse-dock" aria-label="快捷功能栏"></nav>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.min.js",
+        "three/addons/": "./vendor/three/addons/"
+      }
+    }
+  </script>
+  <script src="./src/engine/kernel.js"></script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
